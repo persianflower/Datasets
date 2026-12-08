@@ -1,0 +1,201 @@
+Sr. No,Title,Severity,Detection
+1,Incorrect consumption prediction,4,4
+2,Incorrect consumption prediction,4,4
+3,Incorrect consumption prediction,1,4
+4,Incorrect consumption prediction,3,4
+5,Incorrect consumption prediction,4,4
+6,Incorrect consumption prediction,2,4
+7,Incorrect consumption prediction,3,4
+8,Incorrect consumption prediction,5,4
+9,Incorrect consumption prediction,1,4
+10,Incorrect consumption prediction,2,4
+11,Incorrect consumption prediction,3,4
+12,Incorrect consumption prediction,1,4
+13,Incorrect consumption prediction,4,4
+14,Incorrect consumption prediction,2,4
+15,Incorrect consumption prediction,2,4
+16,Incorrect consumption prediction,4,4
+17,Incorrect consumption prediction,2,4
+18,Incorrect consumption prediction,4,4
+19,Incorrect consumption prediction,2,4
+20,Incorrect consumption prediction,3,4
+21,Incorrect consumption prediction,1,4
+22,Incorrect consumption prediction,4,4
+23,Incorrect consumption prediction,3,4
+24,Incorrect consumption prediction,2,4
+25,Incorrect consumption prediction,1,4
+26,Incorrect consumption prediction,4,4
+27,Incorrect consumption prediction,1,4
+28,Incorrect consumption prediction,4,4
+29,Incorrect consumption prediction,2,4
+30,Incorrect consumption prediction,1,4
+31,Communication failure,2,2
+32,Communication failure,2,2
+33,Communication failure,1,2
+34,Communication failure,1,2
+35,Communication failure,3,2
+36,Communication failure,2,2
+37,Communication failure,4,2
+38,Communication failure,3,2
+39,Communication failure,2,2
+40,Communication failure,4,2
+41,Communication failure,2,2
+42,Communication failure,3,2
+43,Communication failure,1,2
+44,Communication failure,2,2
+45,Communication failure,3,2
+46,Communication failure,4,2
+47,Communication failure,2,2
+48,Communication failure,3,2
+49,Communication failure,1,2
+50,Communication failure,4,2
+51,Communication failure,2,2
+52,Communication failure,3,2
+53,Communication failure,2,2
+54,Communication failure,1,2
+55,Communication failure,2,2
+56,Communication failure,4,2
+57,Communication failure,2,2
+58,Communication failure,3,2
+59,Communication failure,2,2
+60,Communication failure,1,2
+61,False anomaly detection,3,3
+62,False anomaly detection,3,3
+63,False anomaly detection,3,3
+64,False anomaly detection,3,3
+65,False anomaly detection,1,3
+66,False anomaly detection,2,3
+67,False anomaly detection,4,3
+68,False anomaly detection,1,3
+69,False anomaly detection,2,3
+70,False anomaly detection,2,3
+71,False anomaly detection,3,3
+72,False anomaly detection,5,3
+73,False anomaly detection,3,3
+74,False anomaly detection,2,3
+75,False anomaly detection,2,3
+76,False anomaly detection,3,3
+77,False anomaly detection,4,3
+78,False anomaly detection,2,3
+79,False anomaly detection,3,3
+80,False anomaly detection,1,3
+81,False anomaly detection,3,3
+82,False anomaly detection,4,3
+83,False anomaly detection,2,3
+84,False anomaly detection,4,3
+85,False anomaly detection,2,3
+86,False anomaly detection,3,3
+87,False anomaly detection,4,3
+88,False anomaly detection,2,3
+89,False anomaly detection,3,3
+90,False anomaly detection,4,3
+91,Delayed fault notification,4,1
+92,Delayed fault notification,2,1
+93,Delayed fault notification,2,1
+94,Delayed fault notification,3,1
+95,Delayed fault notification,4,1
+96,Delayed fault notification,2,1
+97,Delayed fault notification,2,1
+98,Delayed fault notification,2,1
+99,Delayed fault notification,4,1
+100,Delayed fault notification,1,1
+101,Delayed fault notification,2,1
+102,Delayed fault notification,3,1
+103,Delayed fault notification,4,1
+104,Delayed fault notification,3,1
+105,Delayed fault notification,5,1
+106,Delayed fault notification,2,1
+107,Delayed fault notification,3,1
+108,Delayed fault notification,4,1
+109,Delayed fault notification,1,1
+110,Delayed fault notification,3,1
+111,Delayed fault notification,4,1
+112,Delayed fault notification,3,1
+113,Delayed fault notification,5,1
+114,Delayed fault notification,3,1
+115,Delayed fault notification,2,1
+116,Delayed fault notification,4,1
+117,Delayed fault notification,2,1
+118,Delayed fault notification,3,1
+119,Delayed fault notification,1,1
+120,Delayed fault notification,2,1
+121,Incorrect meter classification,3,4
+122,Incorrect meter classification,4,4
+123,Incorrect meter classification,2,4
+124,Incorrect meter classification,3,4
+125,Incorrect meter classification,1,4
+126,Incorrect meter classification,2,4
+127,Incorrect meter classification,4,4
+128,Incorrect meter classification,5,4
+129,Incorrect meter classification,2,4
+130,Incorrect meter classification,3,4
+131,Incorrect meter classification,4,4
+132,Incorrect meter classification,4,4
+133,Incorrect meter classification,2,4
+134,Incorrect meter classification,5,4
+135,Incorrect meter classification,4,4
+136,Incorrect meter classification,2,4
+137,Incorrect meter classification,3,4
+138,Incorrect meter classification,1,4
+139,Incorrect meter classification,3,4
+140,Incorrect meter classification,2,4
+141,Incorrect meter classification,2,4
+142,Incorrect meter classification,4,4
+143,Incorrect meter classification,2,4
+144,Incorrect meter classification,3,4
+145,Incorrect meter classification,4,4
+146,Incorrect meter classification,1,4
+147,Incorrect meter classification,2,4
+148,Incorrect meter classification,4,4
+149,Incorrect meter classification,2,4
+150,Incorrect meter classification,3,4
+151,Incorrect consumption prediction,4,4
+152,Incorrect consumption prediction,1,4
+153,Incorrect consumption prediction,2,4
+154,Incorrect consumption prediction,4,4
+155,Incorrect consumption prediction,2,4
+156,Incorrect consumption prediction,3,4
+157,Incorrect consumption prediction,5,4
+158,Incorrect consumption prediction,2,4
+159,False anomaly detection,4,3
+160,False anomaly detection,5,3
+161,False anomaly detection,2,3
+162,False anomaly detection,3,3
+163,False anomaly detection,4,3
+164,False anomaly detection,1,3
+165,False anomaly detection,2,3
+166,False anomaly detection,3,3
+167,False anomaly detection,4,3
+168,False anomaly detection,5,3
+169,False anomaly detection,2,3
+170,False anomaly detection,2,3
+171,False anomaly detection,4,3
+172,False anomaly detection,2,3
+173,Incorrect meter classification,1,4
+174,Incorrect meter classification,2,4
+175,Incorrect meter classification,4,4
+176,Incorrect meter classification,4,4
+177,Incorrect meter classification,2,4
+178,Communication failure,1,2
+179,Communication failure,2,2
+180,Communication failure,4,2
+181,Communication failure,2,2
+182,Communication failure,1,2
+183,Communication failure,2,2
+184,Communication failure,3,2
+185,Communication failure,4,2
+186,Communication failure,2,2
+187,Communication failure,3,2
+188,Communication failure,4,2
+189,Communication failure,2,2
+190,Communication failure,3,2
+191,Communication failure,4,2
+192,Communication failure,3,2
+193,Incorrect consumption prediction,1,4
+194,Incorrect consumption prediction,2,4
+195,Incorrect consumption prediction,4,4
+196,Incorrect consumption prediction,2,4
+197,False anomaly detection,3,3
+198,Incorrect meter classification,1,4
+199,Communication failure,3,2
+200,False anomaly detection,5,3
