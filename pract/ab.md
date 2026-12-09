@@ -1,6 +1,8 @@
 
 | Pract | Link |
 | -- | -- |
+| Univariate Linear Regression | [https://github.com/persianflower/Datasets/blob/main/pract/Profit_Dataset.txt] |
+| Logistic Regression | [https://github.com/persianflower/Datasets/blob/main/pract/studentData%20(1).txt] |
 | AI Based Resume Screening System | [https://github.com/persianflower/AI_Resume_Screening] |
 | To compare human and AI performance using common classification metrics. | [https://www.kaggle.com/datasets/tinu10kumar/sms-spam-dataset] |
 | To calculate normalised feature importance and explain an AI decision | [https://api.slingacademy.com/v1/sample-data/files/student-scores.csv] |
